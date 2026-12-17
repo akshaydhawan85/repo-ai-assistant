@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repo AI Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Repo AI Assistant</h1>
+    <span id="mode" class="pill" title="Whether a language model is configured">checking…</span>
+  </header>
+
+  <section id="index-bar" aria-label="Index a repository">
+    <input id="source" type="text" placeholder="Folder path or https://github.com/owner/repo" aria-label="Repository folder or git URL">
+    <button id="index-btn">Index</button>
+    <input id="token" type="password" placeholder="API token" aria-label="API token" hidden>
+  </section>
+  <p id="status" role="status"></p>
+
+  <main>
+    <section id="chat" aria-label="Conversation">
+      <div id="overview" hidden></div>
+      <div id="log" aria-live="polite"></div>
+      <form id="ask-form">
+        <input id="question" type="text" placeholder="Ask about the code, e.g. where is authentication handled?" aria-label="Question" autocomplete="off" disabled>
+        <button id="ask-btn" disabled>Ask</button>
+      </form>
+    </section>
+    <aside id="viewer" aria-label="Cited code">
+      <h2 id="viewer-title">Cited code</h2>
+      <pre id="viewer-code">Click a citation to see the code.</pre>
+    </aside>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

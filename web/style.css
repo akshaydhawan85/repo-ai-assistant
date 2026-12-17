@@ -1,0 +1,23 @@
+:root { --bg:#fafafa; --fg:#1b1f24; --muted:#59636e; --card:#fff; --line:#d0d7de; --accent:#0969da; --code:#f6f8fa; --hl:#fff8c5; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --fg:#e6edf3; --muted:#8b949e; --card:#161b22; --line:#30363d; --accent:#58a6ff; --code:#0d1117; --hl:#3b2e00; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui, sans-serif; }
+header { display:flex; align-items:center; gap:12px; padding:14px 16px; border-bottom:1px solid var(--line); }
+h1 { font-size:18px; margin:0; } h2 { font-size:14px; margin:0 0 8px; color:var(--muted); }
+.pill { font-size:12px; padding:2px 10px; border:1px solid var(--line); border-radius:999px; color:var(--muted); }
+#index-bar, #ask-form { display:flex; gap:8px; padding:12px 16px; }
+input[type=text], input[type=password] { flex:1; padding:9px 12px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--fg); font:inherit; min-width:0; }
+button { padding:9px 16px; border:0; border-radius:8px; background:var(--accent); color:#fff; font:inherit; cursor:pointer; }
+button:disabled { opacity:.5; cursor:not-allowed; }
+#status { margin:0 16px; min-height:1.4em; color:var(--muted); }
+main { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,2fr); gap:16px; padding:0 16px 16px; }
+@media (max-width:800px) { main { grid-template-columns:1fr; } }
+#chat, #viewer { background:var(--card); border:1px solid var(--line); border-radius:10px; min-height:360px; }
+#chat { display:flex; flex-direction:column; } #log { flex:1; padding:12px 16px; overflow:auto; max-height:60vh; }
+#overview { padding:12px 16px; border-bottom:1px solid var(--line); color:var(--muted); font-size:13px; }
+.msg { margin:0 0 14px; } .msg .who { font-size:12px; color:var(--muted); }
+.msg .text { white-space:pre-wrap; word-break:break-word; }
+.cites { margin-top:6px; display:flex; flex-wrap:wrap; gap:6px; }
+.cite { font:12px ui-monospace, monospace; padding:3px 8px; background:var(--code); color:var(--accent); border:1px solid var(--line); border-radius:6px; cursor:pointer; }
+#viewer { padding:12px 16px; } #viewer-code { margin:0; padding:10px; background:var(--code); border-radius:8px; overflow:auto; max-height:60vh; font:12px/1.5 ui-monospace, monospace; white-space:pre; }
+.ln { color:var(--muted); display:inline-block; width:4ch; text-align:right; margin-right:1.2ch; user-select:none; }
