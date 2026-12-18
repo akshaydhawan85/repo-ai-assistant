@@ -1,5 +1,7 @@
 # Repo AI Assistant
 
+[![ci](https://github.com/akshaydhawan85/repo-ai-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/akshaydhawan85/repo-ai-assistant/actions/workflows/ci.yml)
+
 **Ask questions about a codebase and get answers that cite the exact file and line range.**
 Point it at a local folder or a public Git URL. It indexes the code, finds the most relevant pieces with BM25 ranking, and then either lists them (offline mode, no API key) or hands them to an LLM that writes the explanation using only those pieces.
 
